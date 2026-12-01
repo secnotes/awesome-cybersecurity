@@ -111,6 +111,7 @@ Awesome cybersecurity repositories (Data is automatically updated regularly)
 - [Awesome-SOAR](https://github.com/correlatedsecurity/Awesome-SOAR) - A curated Cyber "Security Orchestration, Automation and Response (SOAR)" awesome list.
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) - A curated list of CTF frameworks, libraries, resources and softwares.
 - [oopssec-store](https://github.com/kOaDT/oss-oopssec-store) - An intentionally vulnerable e-commerce application built with Next.js for web security training and CTF practice.
+- [soc-home-lab](https://github.com/szzxli/soc-home-lab) - Free MIT-licensed hands-on SOC labs: CISA KEV hunt packs with synthetic logs and reference detections, a CloudTrail IOC analyzer with an in-browser demo, phishing triage, and ELF binary triage.
 
 ## Information
 
