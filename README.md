@@ -127,3 +127,4 @@ Awesome cybersecurity repositories (Data is automatically updated regularly)
 - [Awesome-Security-Gists](https://github.com/Hack-with-Github/Awesome-Security-Gists) - A collection of various GitHub gists for hackers, pentesters and security researchers.
 - [Awesome-Security-Tool-List](https://github.com/tina1998612/Awesome-Security-Tool-List) - This is a list of security tools that I have used or recommend. Welcome any contributions!
 - [awesome-zero-trust](https://github.com/pomerium/awesome-zero-trust) - A curated collection of awesome resources for the zero-trust security model.
+- [IMBA Wallet KYT & Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519) and OpenAPI 3.0.3 providing KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) and spend-only AI agent containment with zero crypto-withdrawal endpoints.
