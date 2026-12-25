@@ -112,6 +112,7 @@ Awesome cybersecurity repositories (Data is automatically updated regularly)
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) - A curated list of CTF frameworks, libraries, resources and softwares.
 - [oopssec-store](https://github.com/kOaDT/oss-oopssec-store) - An intentionally vulnerable e-commerce application built with Next.js for web security training and CTF practice.
 - [soc-home-lab](https://github.com/szzxli/soc-home-lab) - Free MIT-licensed hands-on SOC labs: CISA KEV hunt packs with synthetic logs and reference detections, a CloudTrail IOC analyzer with an in-browser demo, phishing triage, and ELF binary triage.
+- [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) proof harness, key-committing AES-256-GCM, HTTP 402 scoped agent mandates, and TLA+ BFT audit surface.
 
 ## Information
 
