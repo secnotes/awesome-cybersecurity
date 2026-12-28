@@ -127,3 +127,4 @@ Awesome cybersecurity repositories (Data is automatically updated regularly)
 - [Awesome-Security-Gists](https://github.com/Hack-with-Github/Awesome-Security-Gists) - A collection of various GitHub gists for hackers, pentesters and security researchers.
 - [Awesome-Security-Tool-List](https://github.com/tina1998612/Awesome-Security-Tool-List) - This is a list of security tools that I have used or recommend. Welcome any contributions!
 - [awesome-zero-trust](https://github.com/pomerium/awesome-zero-trust) - A curated collection of awesome resources for the zero-trust security model.
+- [osec.one](https://b59.link/wl-secnotes-osec) - Free web, TLS, DNS, and email security checks plus auth, CAPTCHA, and behavior-verification tools for apps.
